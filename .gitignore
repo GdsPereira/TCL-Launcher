@@ -1,0 +1,15 @@
+# Local build & signing artifacts
+/build/
+*.apk
+debug.keystore
+
+# Local Android SDK copies
+/android-34/
+/platforms/
+/build-tools/
+/platform-tools/
+
+# Local tooling / unrelated files
+/graft/
+.ignore
+reorganize_resume.py
