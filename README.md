@@ -7,6 +7,8 @@
 
 Um launcher leve, rápido e sem anúncios para **Android TV / TCL**, escrito em **Java puro (zero dependências externas, sem Gradle)** com visual inspirado no **Apple TV (tvOS) / Cinema** e navegação otimizada para controle remoto.
 
+![Preview do TCL Home na TV](docs/preview.png)
+
 ---
 
 ## Destaques
